@@ -1,6 +1,6 @@
 1. Introducción
 2. Estado del arte
-3. Herramientas Colavorativas
+3. Herramientas Colaborativas
 4. Implicaciones legales
 5. Planificación temporal
 6. Plan de riesgo
