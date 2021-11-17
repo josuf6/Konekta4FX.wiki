@@ -5,6 +5,7 @@ Esta es la documentación que recopila el proceso de realización de el proyecto
 
 
 Descripcion del juego:
+
 Gure taldeak aukeratu duen jokoa konekta 4 da. Txandaka eta 2 jokalarien artean jolasten den joko bat da. Irabazlea izateko kolore berdineko 4 fitxa edo gehiago jarraian jartzea da. Hau lortzeko hiru modu daude: kolore berdineko fitxak errenkada berdinean, zutabe berdinean egotea edo diagonalki jarraian egotea.
 
 Zenbait aldaketa dakartza gure bertsio honek, izan ere komodinak erabiliko ditugu. Komodinak abantailak emango dituzte partidan, eta hurrengokoak izango dira:
