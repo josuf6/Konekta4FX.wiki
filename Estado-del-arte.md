@@ -1,1 +1,1 @@
-kkk
+Analizar el mercado de competencias
