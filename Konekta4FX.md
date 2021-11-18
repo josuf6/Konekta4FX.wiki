@@ -31,6 +31,7 @@ Además hemos decidido alejarnos de los colores amarillo y rojo tradicionales qu
 Por último nuestra última idea innovadora ha sido añadir una base de datos que guarda un histórico de las partidas permitiéndonos ver quien es la persona que más partidas ha ganado (además de con cuantos movimientos, con cuanto tiempo, contra quién y cuándo).
 
 <img src="https://github.com/josuf6/Konekta4FX/blob/master/download.jpg" alt="conect4" width="350"/>
+<caption>hola que tal</caption>
 
 # Herramientas colaborativas
 Para el desarrollo de un proyecto colaborativo, es necesario hacer uso de herramienta colaborativas tanto para la realización de la documentación acorde con el trabajo, como para llevar un control sobre las versiones del programa realizado.
