@@ -1,1 +1,0 @@
-Analizar el mercado de competencias
