@@ -56,23 +56,23 @@ En el apartado de desventajas, en GitHub destacan una interfaz de usuario comple
 
 # Implicaciones legales
 En este apartado del documento vamos a hablar de las implicaciones legales del proyecto. Para llevar a cabo este proyecto hemos tenido que utilizar dos lenguajes:
-Java y SQL. Para programar el juego en sí nos hemos apoyado en Java ya que es lo ideal para programar este tipo de juegos básicos y como software para llevar a cabo nuestro código 
-hemos hecho uso de IntelliJ, una aplicacion que nos sirve para reflejar nuestro código, comprobar que nuestro código funciona correctamente y ver los errores cometidos.
+Java (https://www.java.com/es/) y SQL. Para programar el juego en sí nos hemos apoyado en Java ya que es lo ideal para programar este tipo de juegos básicos y como software para llevar a cabo nuestro código 
+hemos hecho uso de IntelliJ (https://www.jetbrains.com/es-es/idea/), una aplicacion que nos sirve para reflejar nuestro código, comprobar que nuestro código funciona correctamente y ver los errores cometidos.
 
-Además del código hemos añadido una interfaz gráfica y para ello hemos hecho uso de la aplicación Scene Builder, software que ha hecho posible que el código escrito
+Además del código hemos añadido una interfaz gráfica y para ello hemos hecho uso de la aplicación Scene Builder (https://gluonhq.com/products/scene-builder/), software que ha hecho posible que el código escrito
 sea visible en una interfaz gráfica haciendo uso de los distintos componentes que nos ofrece este software.
 
 El juego lo hemos unido con una base de datos que al final de cada partida muestra al jugador su puntuación, y para eso hemos utilizado el lenguaje SQL.
-Para utilizar este recurso hemos utilizado el software de SQLite que sirve como una base de datos y la hemos conectado con el código a base de IntelliJ.
+Para utilizar este recurso hemos utilizado el software de SQLite (https://www.sqlite.org/index.html) que sirve como una base de datos y la hemos conectado con el código a base de IntelliJ.
 A lo que se refiere a las imagenes que hemos utilizado para esta interfaz, en nuestro caso los distintos colores de las fichas, los hemos mediante los software
-gimp2 y paint3d. Todos los software anteriormente mencionados son libres de uso, por lo tanto son públicos.
+gimp2 (https://www.gimp.org/) y paint3d. Todos los software anteriormente mencionados son libres de uso, por lo tanto son públicos.
 
-Los únicos datos utilizados en el proyecto son los nombres de los participantes(o el nickname que ellos eligan que puede ser cualquiera) que van a jugar la partida. 
+Los únicos datos utilizados en el proyecto son los nombres de los participantes (o el nickname que ellos eligan que puede ser cualquiera) que van a jugar la partida. 
 Van a haber dos nombres por partida que jugaran entre ellos y estos nombres son posteriormente utilizados para guardarlos en la base de datos y asignarles una puntuación.
 
 
-En lo que se refiere a ver si se cumple RGPD(uso de datos de índole personal) no nos ha sido necesario cumplir este reglamento ya que no utilizamos ningun tipo de dato personal.
-Ya que nuestro proyecto no incluye ninguna web personal tampoco nos ha sido necesario cumplir el reglamento LSSI(para empresas a nivel estatal que sacan benficios de una web).
+En lo que se refiere a ver si se cumple RGPD (https://www.boe.es/doue/2016/119/L00001-00088.pdf) (uso de datos de índole personal) no nos ha sido necesario cumplir este reglamento ya que no utilizamos ningun tipo de dato personal.
+Ya que nuestro proyecto no incluye ninguna web personal tampoco nos ha sido necesario cumplir el reglamento LSSI (https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758) (para empresas a nivel estatal que sacan benficios de una web).
 
 # Planificación temporal
 
