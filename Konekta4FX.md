@@ -5,10 +5,19 @@
 
 
 # Introducción
+[//]: # (este apartado igual hay que cambiarlo cuando desarrollemos los otros apartados)
+[//]: # (planteamiento del problema, proposito, metodologia, resulados o hallazgos, conlusion)
 
+Esta es la documentación que recopila el proceso de realización de el proyecto **Konekta4FX**.
+Decidimos tomar como tema para nuestro proyecto ampliar y mejorar el juego de conecta4 que desarrollamos para el proyecto final de la asignatura de Programación Modular Orientada a Objetos (PMOO) de 1º curso.
 
+El juego conecta4 consiste en un tablero sobre el que dos jugadores ponen sus fichas con el objetivo de conectar 4 del mismo color entre sí en una línea recta. Por lo tanto hay 3 opciones: en horizontal, en vertical y en diagonal.
 
-Komodinak taulan ausazko posizioetan agertuko dira. Hauek eskuratuko dira fitxa bat komodin bat dagoen posizioan erortzen denean (adibidez: komodinetako bat 3. errenkadan eta 2. zutabean badago eta 2. errenkadan eta 2. zutabean aurkariak fitxa jarri badu, zuk komodina eskuratzeko ahalmena izango duzu zure aukariaren gainean fitxa jarriz). 
+Lo especial de nuestra versión es que implementamos un cambio substancial al juego base, se trata de la introducción de comodines. Diseñamos dos tipos de comodines: bomba y transformar.
+El primero hace desaparecer las fichas contiguas (independientemente si son suyas o del rival), por lo tanto, si las hubiera, las fichas de los lados y la inferior. El segundo, convierte la ficha sobre la que haya caído en el color contrario(cambiando su color). Los comodines se obtendrán aleatoriamente cuando se caiga sobre la una casilla especial **C**. Estas casillas especiales se le asignaran a posiciones del tablero de manera aleatoria.
+
+Una vez obtengamos un comodín podremos decidir si lo queremos usar después de haber tirado la ficha (incluso en el mismo turno en la que lo consigamos), de manera que los efectos se le apliquen a esta.
+
 
 * OHARRA: komodinak lortu aurretik jokalariak ez du jakingo zein den egokituko litzaiokeen komodina.
 
