@@ -9,7 +9,7 @@
 [//]: # (planteamiento del problema, proposito, metodologia, resulados o hallazgos, conlusion)
 
 Esta es la documentación que recopila el proceso de realización de el proyecto **Konekta4FX**.
-Decidimos tomar como tema para nuestro proyecto ampliar y mejorar el juego de conecta4 que desarrollamos para el proyecto final de la asignatura de Programación Modular Orientada a Objetos (PMOO) de 1º curso.
+Decidimos tomar como tema para nuestro proyecto ampliar y mejorar el juego de conecta4 que desarrollamos para el proyecto final de la asignatura de Programación Modular Orientada a Objetos (PMOO) de 1º curso. Para ello haremos uso de herramientas que hemos ido conociendo después de la realización del proyecto original, la más destacable, JavaFX; para añadir una interfaz gráfica.
 
 El juego conecta4 consiste en un tablero sobre el que dos jugadores ponen sus fichas con el objetivo de conectar 4 del mismo color entre sí en una línea recta. Por lo tanto hay 3 opciones: en horizontal, en vertical y en diagonal.
 
@@ -19,9 +19,8 @@ El primero hace desaparecer las fichas contiguas (independientemente si son suya
 Una vez obtengamos un comodín podremos decidir si lo queremos usar después de haber tirado la ficha (incluso en el mismo turno en la que lo consigamos), de manera que los efectos se le apliquen a esta.
 
 
-* OHARRA: komodinak lortu aurretik jokalariak ez du jakingo zein den egokituko litzaiokeen komodina.
+* AVISO: en caso de poseer un comodín y caer sobre otra de las casillas especiales este nuevo comodín se sobrescribirá sobre el anterior (borrando el anterior).
 
-Komodin bat jada izatekotan eta zure fitxa bat komodindun gelaxka batean erortzekotan komodin zaharra ezabatu eta berriarekin geratuko zara.
 
 # Estado del arte
 
