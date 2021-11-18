@@ -29,6 +29,25 @@ Komodin bat jada izatekotan eta zure fitxa bat komodindun gelaxka batean erortze
 
 
 # Herramientas colaborativas
+Para el desarrolo de un proyecto colaborativo, es necesario hacer uso de herramienta colaborativas tanto para la realización de la documentación acorde con el trabajo, como para llevar un control sobre las versiones del programa realizado.
+
+## Nuestra elección
+En el caso de Konekta4FX, hemos utilizado la wiki de GitHub (<https://docs.github.com/es/communities/documenting-your-project-with-wikis/about-wikis>) como gestor de documentación, y un repositorio de GitHub (<https://docs.github.com/es/repositories/creating-and-managing-repositories/about-repositories>) como control de versiones. Utilizando estas dos herramientas, podemos disponer de la información contenida en ellas en un mismo lugar, ya que la wiki del proyecto está integrada en el repositorio utilizado para almacenar el código.
+
+Esta elección se debe principalmente al hecho de tener acceso al código del programa y a la documentación del proyecto desde la misma plataforma. Teniendo toda la información en un mismo lugar, resulta más sencillo manejarla. A este hecho se le suma la popularidad de la plataforma, GitHub (<https://github.com/>), cuya popularidad hace posible que haya una gran cantidad de documentos sobre cómo utilizarla, a los que poder recurrir en caso de tener alguna dificultad a la hora de realizar una tarea. Por último, es necesario mencionar que el uso habitual de GitHub facilita bastante nuestra elección.
+
+## Alternativas
+### Gestor de documentación
+MediaWiki
+
+
+### Herramienta de control de versiones
+
+Como alternativa de herramienta de control de versiones planteamos la posibilidad de utilizar las plataformas GitLab (<https://about.gitlab.com/>) y Bitbucket (<https://bitbucket.org/>). Para tomar la decisión sobre la plataforma a elegir tuvimos que realizar un análisis en torno a cada una de las posibilidades, basado en las ventajas e inconvenientes de cada uno, y la experiencia personal de uso (<https://www.clubdetecnologia.net/blog/2017/github-vs-gitlab-vs-bitbucket-que-repositorio-elegir/>).
+
+Como ventajas, en GitHub destaca la popularidad de la plataforma sobre la competencia, y la integración en los softwares de programación más populares (Eclipse, IntelliJ, ...). En nuestro caso, destaca también la familiarización con GitHub, debido a la cual no necesitaríamos un periodo de adaptación para poder trabajar con esta herramienta. En el caso de GitLab, es destacable el plan gratuito que ofrece; no hay límite en cuanto a la cantidad de repositorios públicos y privados que se permite crear a un usuario. Por último, cabe destacar que la interfaz de usuario que ofrece Bitbucket es bastante atractiva y sencilla de usar.
+
+En el apartado de desventajas, en GitHub destacan una interfaz de usuario compleja de utilizar, la cual impide a los nuevos usuarios desenvolverse con soltura desde el primer momento. En el caso de GitLab, los problemas técnicos son más frecuentes que en las alternativas disponibles. Para finalizar, Bittbucket no es una plataforma pensada para trabajar con proyectos de código abierto, aunque los admite.
 
 
 # Implicaciones legales
