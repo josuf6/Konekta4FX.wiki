@@ -24,6 +24,12 @@ Una vez obtengamos un comodín podremos decidir si lo queremos usar después de 
 
 # Estado del arte
 
+Poco nuevo se puede decir del estado del arte de los juegos de mesa, y en específico, del 4 en raya. Ya se han hecho versiones del conecta4 digitales, por eso mismo hemos decidido añadir algo nunca antes visto en un intento de colocarnos en la vanguardia de un juego que no ha recibido actualizaciones en 47 años (salió originalmente en el 1974). Esta actualización rompedora son los poderes especiales que te proporcionan los comodines en nuestra versión del juego clásico.
+
+Además hemos decidido alejarnos de los colores amarillo y rojo tradicionales que caracterizan el juego permitiendo que los jugadores puedan escoger con que fichas van a jugar.
+
+Por último nuestra última idea innovadora ha sido añadir una base de datos que guarda un histórico de las partidas permitiéndonos ver quien es la persona que más partidas ha ganado (además de con cuantos movimientos, con cuanto tiempo, contra quién y cuándo).
+
 
 # Herramientas colaborativas
 Para el desarrollo de un proyecto colaborativo, es necesario hacer uso de herramienta colaborativas tanto para la realización de la documentación acorde con el trabajo, como para llevar un control sobre las versiones del programa realizado.
