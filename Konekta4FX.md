@@ -1,4 +1,10 @@
-### Introducción
+# Índice
+
+
+# Abstract bilingüe
+
+
+# Introducción
 [//]: # (este apartado igual hay que cambiarlo cuando desarrollemos los otros apartados)
 [//]: # (planteamiento del problema, proposito, metodologia, resulados o hallazgos, conlusion)
 
@@ -18,3 +24,26 @@ Komodinak taulan ausazko posizioetan agertuko dira. Hauek eskuratuko dira fitxa 
 * OHARRA: komodinak lortu aurretik jokalariak ez du jakingo zein den egokituko litzaiokeen komodina.
 
 Komodin bat jada izatekotan eta zure fitxa bat komodindun gelaxka batean erortzekotan komodin zaharra ezabatu eta berriarekin geratuko zara.
+
+# Estado del arte
+
+
+# Herramientas colaborativas
+
+
+# Implicaciones legales
+
+
+# Planificación temporal
+
+
+# Plan de riesgos
+
+
+# Diseño e implementación
+
+
+# Conclusiones
+
+
+# Bibliografía
