@@ -30,7 +30,7 @@ Además hemos decidido alejarnos de los colores amarillo y rojo tradicionales qu
 
 Por último nuestra última idea innovadora ha sido añadir una base de datos que guarda un histórico de las partidas permitiéndonos ver quien es la persona que más partidas ha ganado (además de con cuantos movimientos, con cuanto tiempo, contra quién y cuándo).
 
-[[file:///C:/Users/jordi/Desktop/download.jpg]]
+![](https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDM2NDM2fGltYWdlL2pwZWd8aDM3L2hkYS8xMTI3NDEzMTcwMTc5MHwzYTFiMzI2YWRiOTk1YWQ1MTA3MjFhMDIxZTc2MzUxOTk3MDU2M2YwY2U3YjY2MTdiOTI5OGU0MWVmZDEzOTdi)
 
 # Herramientas colaborativas
 Para el desarrollo de un proyecto colaborativo, es necesario hacer uso de herramienta colaborativas tanto para la realización de la documentación acorde con el trabajo, como para llevar un control sobre las versiones del programa realizado.
