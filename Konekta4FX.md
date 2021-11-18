@@ -29,7 +29,7 @@ Komodin bat jada izatekotan eta zure fitxa bat komodindun gelaxka batean erortze
 
 
 # Herramientas colaborativas
-Para el desarrolo de un proyecto colaborativo, es necesario hacer uso de herramienta colaborativas tanto para la realización de la documentación acorde con el trabajo, como para llevar un control sobre las versiones del programa realizado.
+Para el desarrollo de un proyecto colaborativo, es necesario hacer uso de herramienta colaborativas tanto para la realización de la documentación acorde con el trabajo, como para llevar un control sobre las versiones del programa realizado.
 
 ## Nuestra elección
 En el caso de Konekta4FX, hemos utilizado la wiki de GitHub (<https://docs.github.com/es/communities/documenting-your-project-with-wikis/about-wikis>) como gestor de documentación, y un repositorio de GitHub (<https://docs.github.com/es/repositories/creating-and-managing-repositories/about-repositories>) como control de versiones. Utilizando estas dos herramientas, podemos disponer de la información contenida en ellas en un mismo lugar, ya que la wiki del proyecto está integrada en el repositorio utilizado para almacenar el código.
