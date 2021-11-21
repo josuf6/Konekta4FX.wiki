@@ -157,6 +157,8 @@ detenidamente en grupo. De cómo estaba antes el programa a cómo lo está ahora
 
 Para concluir hemos aprendido a manejar varios software diferentes y a utilizar herramientas colaborativas que ayudan que el trabajo en grupo sea mucho más fácil. Hemos profundizado e interiorizado en varios aspectos de la programación y a relacionar el codigo con una interfaz gráfica y con una base de datos y a arreglar los errores que por el camino hemos tenido.
 
+A lo que se refiere a las herramientas colaborativas usadas en el proyecto tenemos que destacar dos: el repositorio de github y la wiki de Github. Como gestor de versiones hemos utilizado el repositorio de Github, con esto hemos podido hacer un control de las versiones del proyecto y que cada cambio realizado en este quede grabado para así no perder ningún nada de lo hecho anteriormente si algo falla y saber quién ha hecho cada aportación. Además esto nos ha servido para poder ir haciendo cada uno por su lado el trabajo y no tener que poner horarios. El problema de esto es que si alguién hace algún cambio sin antes haber actualizado el código pueden haber problemas, aunque no hemos tenido ningún tipo de problemas por suerte. Por el lado del gestor de documentación hemos utilizado la wiki de github, una herramienta que al igual que el repositorio de github nos permite trabajar simultaneamente con lo que nos da una gran ventaja.
+
 # Bibliografía
 [1] <https://es.wikipedia.org/wiki/Conecta_4>
 
