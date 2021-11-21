@@ -53,7 +53,7 @@ Una vez obtengamos un comodín podremos decidir si lo queremos usar después de 
 
 # Estado del arte
 
-Poco nuevo se puede decir del estado del arte de los juegos de mesa, y en específico, del Conecta 4. Ya se han hecho versiones del Conecta 4 digitales, por eso mismo hemos decidido añadir algo nunca antes visto en un intento de colocarnos en la vanguardia de un juego que no ha recibido actualizaciones en 47 años (salió originalmente en el 1974) (<https://es.wikipedia.org/wiki/Conecta_4>). Esta actualización rompedora se caracteriza por los poderes especiales que te proporcionan los comodines en nuestra versión del juego clásico.
+Poco nuevo se puede decir del estado del arte de los juegos de mesa, y en específico, del Conecta 4. Ya se han hecho versiones del Conecta 4 digitales, por eso mismo hemos decidido añadir algo nunca antes visto en un intento de colocarnos en la vanguardia de un juego que no ha recibido actualizaciones en 47 años (salió originalmente en el 1974) (<[[1]](https://es.wikipedia.org/wiki/Conecta_4)>). Esta actualización rompedora se caracteriza por los poderes especiales que te proporcionan los comodines en nuestra versión del juego clásico.
 
 Además hemos decidido añadir más opciones a los colores amarillo y rojo tradicionales que caracterizan el juego, para que los jugadores puedan escoger el color que prefieran para las fichas con las que van a jugar.
 
@@ -158,3 +158,4 @@ detenidamente en grupo. De cómo estaba antes el programa a cómo lo está ahora
 Para concluir hemos aprendido a manejar varios software diferentes y a utilizar herramientas colaborativas que ayudan que el trabajo en grupo sea mucho más fácil. Hemos profundizado e interiorizado en varios aspectos de la programación y a relacionar el codigo con una interfaz gráfica y con una base de datos y a arreglar los errores que por el camino hemos tenido.
 
 # Bibliografía
+<https://es.wikipedia.org/wiki/Conecta_4>
