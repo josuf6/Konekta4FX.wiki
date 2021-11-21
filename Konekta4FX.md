@@ -15,7 +15,7 @@
   * [Datos utilizados](#Datos-utilizados)
 * [Planificación temporal](#Planificación-temporal)
 * [Plan de riesgos](#Plan-de-riesgos)
-* [Diseño e Implementación](#Diseño e implementación)
+* [Diseño e Implementación](#Diseño-e-implementación)
   * [Diseño del programa](#Diseño-del-programa)
   * [Implementación](#Implementación)
 * [Conclusiones](#Conclusiones)
