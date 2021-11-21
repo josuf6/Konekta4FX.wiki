@@ -20,11 +20,14 @@
 
 
 # Abstract bilingüe
+[//]: # (planteamiento del problema, proposito, metodologia, resulados o hallazgos, conlusion)
+El problema a resolver que nos hemos propuesto para este proyecto es el de hacer más "user-friendly" un programa que realizamos hace unos años. Para ello decidimos usar técnicas que hemos aprendido en e tiempo que ha pasado desde esa primera versión del programa. Gracias a estos conocimientos adquiridos también hemos sido capaces de implementar nuevas metodologías y herramientas de trabajo. Esto nos lo planteamos de tal manera que el conecta 4 original, que se jugaba desde la terminal, se pudiera jugar de una manera más visual.
+
+Estamos contentos con los resultados pues podemos decir que conseguimos nuestro objetivo inicial con creces ya que añadimos funcionalidades al proyecto original. A pesar de todo somos conscientes de que hay cosas que se pueden mejorar del resultado modernizando la interfaz gráfica o añadiendo efectos de sonido.
+
 
 
 # Introducción
-[//]: # (este apartado igual hay que cambiarlo cuando desarrollemos los otros apartados)
-[//]: # (planteamiento del problema, proposito, metodologia, resulados o hallazgos, conlusion)
 
 Esta es la documentación que recopila el proceso de realización de el proyecto **Konekta4FX**.
 Decidimos tomar como tema para nuestro proyecto ampliar y mejorar el juego de Conecta 4 que desarrollamos para el proyecto final de la asignatura de Programación Modular Orientada a Objetos (PMOO) de 1º curso. Para ello hemos hecho uso de herramientas que hemos ido conociendo después de la realización del proyecto original, la más destacable, JavaFX; para añadir una interfaz gráfica.
@@ -145,6 +148,6 @@ INSERTAR PANTALLAZO KLASE DIAGRAMA
 INSERTAR PANTALLAZO KLASE DIAGRAMA
 
 # Conclusiones
-
+[//]: # (se puede poner cosas que mejorar a futuro, por ejemplo los efectos de sonido que no conseguimos meter)
 
 # Bibliografía
