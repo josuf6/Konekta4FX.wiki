@@ -151,6 +151,10 @@ INSERTAR PANTALLAZO KLASE DIAGRAMA
 INSERTAR PANTALLAZO KLASE DIAGRAMA
 
 # Conclusiones
-[//]: # (se puede poner cosas que mejorar a futuro, por ejemplo los efectos de sonido que no conseguimos meter)
+Para terminar, ha sido un proyecto muy interesante debido a todas las herramientas que hemos tenido que utilizar para completarlo.
+La idea de coger un proyecto anterior y mejorarlo haciendo así varias versiones de ello demuestra que siempre se pueden hacer mejoras pensandolo
+detenidamente en grupo. De cómo estaba antes el programa a cómo lo está ahora hay un gran paso ya que ha pasado de ser un simple codigo a tener una interfaz gráfica y una base de datos. Así, hemos recreado el mítico juego de cuatro en raya en versión online y con varias novedades ya que hemos implementado comodines que hacen que el juego sea más divertido.
+
+Para concluir hemos aprendido a manejar varios software diferentes y a utilizar herramientas colaborativas que ayudan que el trabajo en grupo sea mucho más fácil. Hemos profundizado e interiorizado en varios aspectos de la programación y a relacionar el codigo con una interfaz gráfica y con una base de datos y a arreglar los errores que por el camino hemos tenido.
 
 # Bibliografía
