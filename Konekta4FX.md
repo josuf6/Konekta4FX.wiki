@@ -53,7 +53,7 @@ Una vez obtengamos un comodín podremos decidir si lo queremos usar después de 
 
 # Estado del arte
 
-Poco nuevo se puede decir del estado del arte de los juegos de mesa, y en específico, del Conecta 4. Ya se han hecho versiones del Conecta 4 digitales, por eso mismo hemos decidido añadir algo nunca antes visto en un intento de colocarnos en la vanguardia de un juego que no ha recibido actualizaciones en 47 años (salió originalmente en el 1974) (<[[1]](https://es.wikipedia.org/wiki/Conecta_4)>). Esta actualización rompedora se caracteriza por los poderes especiales que te proporcionan los comodines en nuestra versión del juego clásico.
+Poco nuevo se puede decir del estado del arte de los juegos de mesa, y en específico, del Conecta 4. Ya se han hecho versiones del Conecta 4 digitales, por eso mismo hemos decidido añadir algo nunca antes visto en un intento de colocarnos en la vanguardia de un juego que no ha recibido actualizaciones en 47 años (salió originalmente en el 1974) [[1]](https://es.wikipedia.org/wiki/Conecta_4). Esta actualización rompedora se caracteriza por los poderes especiales que te proporcionan los comodines en nuestra versión del juego clásico.
 
 Además hemos decidido añadir más opciones a los colores amarillo y rojo tradicionales que caracterizan el juego, para que los jugadores puedan escoger el color que prefieran para las fichas con las que van a jugar.
 
@@ -69,7 +69,7 @@ Para el desarrollo de un proyecto colaborativo hemos utilizado Githu
 
 ## Nuestra elección
 
-En el caso de Konekta4FX, hemos utilizado la wiki de GitHub (<https://docs.github.com/es/communities/documenting-your-project-with-wikis/about-wikis>) como gestor de documentación, y un repositorio de GitHub (<https://docs.github.com/es/repositories/creating-and-managing-repositories/about-repositories>) como control de versiones. Utilizando estas dos herramientas, podemos disponer de la información contenida en ellas en un mismo lugar, ya que la wiki del proyecto está integrada en el repositorio utilizado para almacenar el código.
+En el caso de Konekta4FX, hemos utilizado la wiki de GitHub [[2]](https://docs.github.com/es/communities/documenting-your-project-with-wikis/about-wikis) como gestor de documentación, y un repositorio de GitHub [3](https://docs.github.com/es/repositories/creating-and-managing-repositories/about-repositories) como control de versiones. Utilizando estas dos herramientas, podemos disponer de la información contenida en ellas en un mismo lugar, ya que la wiki del proyecto está integrada en el repositorio utilizado para almacenar el código.
 
 Esta elección se debe principalmente al hecho de tener acceso al código del programa y a la documentación del proyecto desde la misma plataforma. Teniendo toda la información en un mismo lugar, resulta más sencillo manejarla. A este hecho se le suma la popularidad de la plataforma, GitHub (<https://github.com/>), que hace posible que haya una gran cantidad de documentos sobre cómo utilizarla, a los que poder recurrir en caso de tener alguna dificultad a la hora de realizar una tarea. Por último, es necesario mencionar que el uso habitual de GitHub facilita bastante nuestra elección.
 
@@ -158,4 +158,9 @@ detenidamente en grupo. De cómo estaba antes el programa a cómo lo está ahora
 Para concluir hemos aprendido a manejar varios software diferentes y a utilizar herramientas colaborativas que ayudan que el trabajo en grupo sea mucho más fácil. Hemos profundizado e interiorizado en varios aspectos de la programación y a relacionar el codigo con una interfaz gráfica y con una base de datos y a arreglar los errores que por el camino hemos tenido.
 
 # Bibliografía
-<https://es.wikipedia.org/wiki/Conecta_4>
+[1] <https://es.wikipedia.org/wiki/Conecta_4>
+[2] <https://docs.github.com/es/communities/documenting-your-project-with-wikis/about-wikis>
+[3] <https://docs.github.com/es/repositories/creating-and-managing-repositories/about-repositories>
+[4]
+[5]
+[6]
