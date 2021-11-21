@@ -1,6 +1,6 @@
 # Índice
 
-* [Abstract](#Abstract bilingüe)
+* [Abstract](# Abstract bilingüe)
 * Estado del arte
 * Herramientas colaborativas
   * Nuestra elección
