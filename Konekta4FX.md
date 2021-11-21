@@ -5,7 +5,7 @@
 * [Herramientas colaborativas](#Herramientas-colaborativas)
   * [Nuestra elección](#Nuestra-elección)
   * [Alternativas](#Alternativas)
-    * [Gestor de cocumentación](#Gestor-de-cocumentación)
+    * [Gestor de documentación](#Gestor-de-documentación)
     * [Herramienta de control de versiones](#Herramienta-de-control-de-versiones)
 * [Implicaciones legales](#Implicaciones-legales)
   * [Software utilizado](#Software-utilizado)
