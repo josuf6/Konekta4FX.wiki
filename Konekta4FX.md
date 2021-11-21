@@ -3,17 +3,17 @@
 * Abstract
 * Estado del arte
 * Herramientas colaborativas
-* * Nuestra elección
-* * Alternativas
-* * * Gestor de cocumentación
-* * * Herramienta de control de versiones
+ * Nuestra elección
+ * Alternativas
+  * Gestor de cocumentación
+  * Herramienta de control de versiones
 * Implicaciones legales
-* * Software utilizado
-* * Datos utilizados
+ * Software utilizado
+ * Datos utilizados
 * Planificación temporal
 * Plan de riesgos
-* * Diseño del programa
-* * Implementación
+ * Diseño del programa
+ * Implementación
 * Conclusiones
 * Bibliografía
 
