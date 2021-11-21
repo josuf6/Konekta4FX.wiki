@@ -69,9 +69,9 @@ Para el desarrollo de un proyecto colaborativo hemos utilizado Githu
 
 ## Nuestra elección
 
-En el caso de Konekta4FX, hemos utilizado la wiki de GitHub [[2]](https://docs.github.com/es/communities/documenting-your-project-with-wikis/about-wikis) como gestor de documentación, y un repositorio de GitHub [3](https://docs.github.com/es/repositories/creating-and-managing-repositories/about-repositories) como control de versiones. Utilizando estas dos herramientas, podemos disponer de la información contenida en ellas en un mismo lugar, ya que la wiki del proyecto está integrada en el repositorio utilizado para almacenar el código.
+En el caso de Konekta4FX, hemos utilizado la wiki de GitHub [[2]](https://docs.github.com/es/communities/documenting-your-project-with-wikis/about-wikis) como gestor de documentación, y un repositorio de GitHub [[3]](https://docs.github.com/es/repositories/creating-and-managing-repositories/about-repositories) como control de versiones. Utilizando estas dos herramientas, podemos disponer de la información contenida en ellas en un mismo lugar, ya que la wiki del proyecto está integrada en el repositorio utilizado para almacenar el código.
 
-Esta elección se debe principalmente al hecho de tener acceso al código del programa y a la documentación del proyecto desde la misma plataforma. Teniendo toda la información en un mismo lugar, resulta más sencillo manejarla. A este hecho se le suma la popularidad de la plataforma, GitHub (<https://github.com/>), que hace posible que haya una gran cantidad de documentos sobre cómo utilizarla, a los que poder recurrir en caso de tener alguna dificultad a la hora de realizar una tarea. Por último, es necesario mencionar que el uso habitual de GitHub facilita bastante nuestra elección.
+Esta elección se debe principalmente al hecho de tener acceso al código del programa y a la documentación del proyecto desde la misma plataforma. Teniendo toda la información en un mismo lugar, resulta más sencillo manejarla. A este hecho se le suma la popularidad de la plataforma, GitHub [[4]](https://github.com/), que hace posible que haya una gran cantidad de documentos sobre cómo utilizarla, a los que poder recurrir en caso de tener alguna dificultad a la hora de realizar una tarea. Por último, es necesario mencionar que el uso habitual de GitHub facilita bastante nuestra elección.
 
 ## Alternativas
 ### Gestor de documentación
@@ -159,8 +159,13 @@ Para concluir hemos aprendido a manejar varios software diferentes y a utilizar 
 
 # Bibliografía
 [1] <https://es.wikipedia.org/wiki/Conecta_4>
+
 [2] <https://docs.github.com/es/communities/documenting-your-project-with-wikis/about-wikis>
+
 [3] <https://docs.github.com/es/repositories/creating-and-managing-repositories/about-repositories>
+
 [4]
+
 [5]
+
 [6]
