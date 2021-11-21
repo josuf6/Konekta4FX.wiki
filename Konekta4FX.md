@@ -24,15 +24,15 @@
 # Abstract bilingüe
 [//]: # (planteamiento del problema, proposito, metodologia, resulados o hallazgos, conlusion)
 ### Español:
-El problema a resolver que nos hemos propuesto para este proyecto es el de hacer más "user-friendly" un programa que realizamos hace unos años. Para ello decidimos usar técnicas que hemos aprendido en e tiempo que ha pasado desde esa primera versión del programa. Gracias a estos conocimientos adquiridos también hemos sido capaces de implementar nuevas metodologías y herramientas de trabajo. Esto nos lo planteamos de tal manera que el conecta 4 original, que se jugaba desde la terminal, se pudiera jugar de una manera más visual.
+El problema a resolver que nos hemos propuesto para este proyecto es el de hacer más "user-friendly" un programa que realizamos hace unos años. Para ello, decidimos usar técnicas que hemos aprendido en e tiempo que ha pasado desde esa primera versión del programa. Gracias a estos conocimientos adquiridos, también hemos sido capaces de implementar nuevas metodologías y herramientas de trabajo. Esto nos lo planteamos de tal manera que el conecta 4 original, que se jugaba desde la terminal, se pudiera jugar de una manera más visual.
 
 Estamos contentos con los resultados pues podemos decir que conseguimos nuestro objetivo inicial con creces ya que añadimos funcionalidades al proyecto original. A pesar de todo somos conscientes de que hay cosas que se pueden mejorar del resultado modernizando la interfaz gráfica o añadiendo efectos de sonido.
 
 ### Inglés:
 
-The problem to solve that we have proposed ourselves for this project is to make more "user-friendly" a program that we carried out a few years ago. To do this we decided to use techniques that we have learned in the time that has passed since that first version of the program. Thanks to this acquired knowledge we have also been able to implement new methodologies and work tools. We approached this in such a way that the original connect 4, which was played from the terminal, could be played in a more visual way.
+The problem to solve that we have proposed ourselves for this project is to make more "user-friendly" a program that we carried out a few years ago. To do this, we decided to use techniques that we have learned in the time that has passed since that first version of the program. Thanks to this acquired knowledge, we have also been able to implement new methodologies and tools. We approached this in such a way that the original connect 4, which was played from the terminal, could be played in a more visual way.
 
-We are happy with the results because we can say that we achieved our initial goal by far since we added functionalities to the original project. Nevertheless we are aware that there are things that can be improved by modernizing the graphical interface or adding sound effects.
+We are happy with the results because we can say that we achieved our initial goal by far since we added functionalities to the original project. Nevertheless we are aware that there are things that can be improved by modernizing the graphic interface or adding sound effects.
 
 
 
