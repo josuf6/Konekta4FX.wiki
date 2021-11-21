@@ -3,9 +3,9 @@
 * Abstract
 * Estado del arte
 * Herramientas colaborativas
- * Nuestra elección
+ >* Nuestra elección
  * Alternativas
-  * Gestor de cocumentación
+  >* Gestor de cocumentación
   * Herramienta de control de versiones
 * Implicaciones legales
  * Software utilizado
