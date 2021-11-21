@@ -65,7 +65,7 @@ Por último nuestra última idea innovadora ha sido añadir una base de datos qu
 
 # Herramientas colaborativas
 
-Para el desarrollo de un proyecto colaborativo, es necesario hacer uso de herramienta colaborativas tanto para la realización de la documentación acorde con el trabajo, como para llevar un control sobre las versiones del programa realizado.
+Para el desarrollo de un proyecto colaborativo hemos utilizado Githu
 
 ## Nuestra elección
 
@@ -128,24 +128,16 @@ El diseño de esta aplicación está basado en una versión anterior, por lo que
 
 Al ejecutar el programa, los usuarios se encuentran con una pantalla en la que deben especificar sus nombres y el color de ficha con el que quieren jugar. Esta información se guarda para utilizarla durante el transcurso del juego.
 
-INSERTAR PANTALLAZO HASIERA
-INSERTAR PANTALLAZO HASIERA
-INSERTAR PANTALLAZO HASIERA
-INSERTAR PANTALLAZO HASIERA
+<img src="https://gyazo.com/9de97731448f117822ec4a26de8114f7" alt="conect4" width="350"/>
 
 Después de especificar los nombres y los colores de ficha de cada usuario, da comienzo la partida. Encontramos una segunda pantalla en la cual se lleva a cabo la partida, en la que aparece el tablero y los elementos necesarios para comprender el estado del juego; estos son el indicador de turno, el comodín disponible de cada jugador (en caso de disponer de alguno) y un contador que indica la duración de la partida. En cada turno, los jugadores deberán primero seleccionar la columna donde desean colocar su ficha. Después de colocarla y, si disponen de algún comodín, deberan decidir si lo utilizan, mediante 2 botones que aparecen en la pantalla.
 
-INSERTAR PANTALLAZO JOKOA
-INSERTAR PANTALLAZO JOKOA
-INSERTAR PANTALLAZO JOKOA
-INSERTAR PANTALLAZO JOKOA
+<img src="https://gyazo.com/d0ee4ed7a2b9da0fda68dd9fd45f8a24" alt="conect4" width="350"/>
 
 Una vez que termina la partida aparece una última pantalla, en la cual los jugadores podrán ver el resultado de la misma. También aparece un ranking con el histórico de partidas.
 
-INSERTAR PANTALLAZO AMAIERA
-INSERTAR PANTALLAZO AMAIERA
-INSERTAR PANTALLAZO AMAIERA
-INSERTAR PANTALLAZO AMAIERA
+
+<img src="https://gyazo.com/14daa030faf730da2d6ae58c94fca3b7" alt="conect4" width="350"/>
 
 ## Implementación
 
