@@ -2,7 +2,7 @@
 
 * [Abstract](#Abstract-bilingüe)
   * [Español](#Español)
-  * [Inglés](#Inlgés)
+  * [Inglés](#Inglés)
 * [Estado del arte](#Estado-del-arte)
 * [Herramientas colaborativas](#Herramientas-colaborativas)
   * [Nuestra elección](#Nuestra-elección)
