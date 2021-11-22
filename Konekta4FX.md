@@ -116,7 +116,7 @@ En lo que se refiere al RGPD (uso de datos de índole personal) [[17]](https://w
 
 # Planificación temporal
 
-<img src="https://github.com/josuf6/Konekta4FX/blob/master/gant.png" alt="conect4" width="350"/>
+<img src="https://github.com/josuf6/Konekta4FX/blob/master/gant.png" alt="conect4" width="800"/>
 
 
 # Plan de riesgos
