@@ -119,6 +119,14 @@ En lo que se refiere al RGPD (uso de datos de índole personal) [[17]](https://w
 
 # Plan de riesgos
 
+Tratándose de un proyecto grupal, es bastante conveniente llevar a cabo un plan de riesgos, en el cual primero se identifican posibles problemas durante la realización del proyecto. Una vez identificados, se diseña un plan de actuación frente a cada posible problema.
+
+En nuestro caso, el mayor riesgo está relacionado con la indisposición de algún miembro del grupo en un momento inesperado, por enfermedad o cualquier otro motivo. En caso de darse tal circunstancia, y en caso de ser un intervalo de tiempo demasiado prolongado, otro miembro del grupo se haría cargo de las tareas, y se trataría de asignárselas al miembor con menor carga de trabajo en ese momento.
+
+Otro riesgo sería tener que realizar un cambio grande en el diseño e implementación del programa, como puede ser una reestructuración integral del código. Esto conllevaría una gran inversión de tiempo, por lo que como medida preventiva decidimos comenzar a construir nuestro programa con bastante antelación. De este modo, podríamos disponer de tiempo necesario en caso de ser necesario.
+
+Por último, hemos identificado algunos riesgos menos importantes, los cuales no necesitan ser planificados porque consideramos que, en caso de existir podríamos solventarlos sin demasiadas dificultades y sin influir demasiado en el transcurso del proyecto. Dentro de estos encontramos dos: necesidad de buscar información o documentación y la instalación de software adicional necesario.
+
 
 # Diseño e implementación
 
@@ -126,7 +134,7 @@ El diseño de esta aplicación está basado en una versión anterior, por lo que
 
 ## Diseño del programa
 
-Al ejecutar el programa, los usuarios se encuentran con una pantalla en la que deben especificar sus nombres y el color de ficha con el que quieren jugar. Esta información se guarda para utilizarla durante el transcurso del juego.
+Al ejecutar el programa, los usuarios se encuentran con una pantalla en la que deben especificar sus nombres y el color de ficha con el que quieren jugar. Esta información se guarda para utilizarla durante la partida.
 
 <img src="https://github.com/josuf6/Konekta4FX/blob/master/hasiera.png" alt="conect4" width="350"/>
 
