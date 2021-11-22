@@ -65,7 +65,7 @@ Por último nuestra última idea innovadora ha sido añadir una base de datos qu
 
 # Herramientas colaborativas
 
-Para el desarrollo de un proyecto colaborativo hemos utilizado Githu
+Para el desarrollo de un proyecto colaborativo, es necesario hacer uso de herramienta colaborativas tanto para la realización de la documentación acorde con el trabajo, como para llevar un control sobre las versiones del programa realizado.
 
 ## Nuestra elección
 
