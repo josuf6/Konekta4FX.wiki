@@ -116,6 +116,8 @@ En lo que se refiere al RGPD (uso de datos de índole personal) [[17]](https://w
 
 # Planificación temporal
 
+<img src="https://github.com/josuf6/Konekta4FX/blob/master/gant.png" alt="conect4" width="350"/>
+
 
 # Plan de riesgos
 
@@ -153,9 +155,10 @@ Un cambio importante en el programa ha sido la implementación del patrón MVC [
 
 En esta versión de la aplicación también ha sido implementado un ranking al final de la partida, en el cual se muestra información de anteriores partidas y usuarios. Para ello, ha sido necesario desarrollar una base de datos, con su correspondiente controlador, el cual resulta útil a la hora de relacionar el programa con la base de datos.
 
-En la siguiente imagen se puede apreciar el diagrama de clases resultante:
-
-<img src="https://github.com/josuf6/Konekta4FX/blob/master/Konekta4FX.png" alt="conect4" width="1702"/>
+INSERTAR PANTALLAZO KLASE DIAGRAMA
+INSERTAR PANTALLAZO KLASE DIAGRAMA
+INSERTAR PANTALLAZO KLASE DIAGRAMA
+INSERTAR PANTALLAZO KLASE DIAGRAMA
 
 # Conclusiones
 Para terminar, ha sido un proyecto muy interesante debido a todas las herramientas que hemos tenido que utilizar para completarlo.
