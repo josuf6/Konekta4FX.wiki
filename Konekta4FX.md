@@ -153,10 +153,7 @@ Un cambio importante en el programa ha sido la implementación del patrón MVC [
 
 En esta versión de la aplicación también ha sido implementado un ranking al final de la partida, en el cual se muestra información de anteriores partidas y usuarios. Para ello, ha sido necesario desarrollar una base de datos, con su correspondiente controlador, el cual resulta útil a la hora de relacionar el programa con la base de datos.
 
-INSERTAR PANTALLAZO KLASE DIAGRAMA
-INSERTAR PANTALLAZO KLASE DIAGRAMA
-INSERTAR PANTALLAZO KLASE DIAGRAMA
-INSERTAR PANTALLAZO KLASE DIAGRAMA
+<img src="https://github.com/josuf6/Konekta4FX/blob/master/Konekta4FX.png" alt="conect4" width="1702"/>
 
 # Conclusiones
 Para terminar, ha sido un proyecto muy interesante debido a todas las herramientas que hemos tenido que utilizar para completarlo.
