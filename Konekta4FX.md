@@ -170,6 +170,32 @@ Para terminar hay que hablar de las futuras versiones del programa y es que ya t
 
 [4] <https://github.com/>
 
-[5]
+[5] <https://www.mediawiki.org/wiki/MediaWiki>
 
-[6]
+[6] <https://es.wikipedia.org/wiki/Wikipedia:Portada>
+
+[7] <https://www.mediawiki.org/wiki/Manual:Deciding_which_wiki_software_to_use/es>
+
+[8] <https://www.mediawiki.org/wiki/Manual:Deciding_which_wiki_software_to_use/es>
+
+[9] <https://about.gitlab.com/>
+
+[10] <https://bitbucket.org/>
+
+[11] <https://www.clubdetecnologia.net/blog/2017/github-vs-gitlab-vs-bitbucket-que-repositorio-elegir/>
+
+[12] https://www.java.com/es/
+
+[13] https://www.jetbrains.com/es-es/idea/
+
+[14] https://gluonhq.com/products/scene-builder/
+
+[15] https://www.sqlite.org/index.html
+
+[16] https://www.gimp.org/
+
+[17] https://www.boe.es/doue/2016/119/L00001-00088.pdf
+
+[18] https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758
+
+[19] <https://es.wikipedia.org/wiki/Modelo%E2%80%93vista%E2%80%93controlador>
