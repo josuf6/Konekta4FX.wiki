@@ -76,16 +76,16 @@ Esta elección se debe principalmente al hecho de tener acceso al código del pr
 ## Alternativas
 ### Gestor de documentación
 
-A pesar de haber tomado la decisión de utilizar la plataforma que ofrece GitHub como medio para almacenar la documentación del proyecto, valoramos MediaWiki (<https://www.mediawiki.org/wiki/MediaWiki>) como alternativa. La decisión sobre qué plataforma usar fue basada en las ventajas y desventajas que tiene cada una de ellas.
+A pesar de haber tomado la decisión de utilizar la plataforma que ofrece GitHub como medio para almacenar la documentación del proyecto, valoramos MediaWiki [[5]](<https://www.mediawiki.org/wiki/MediaWiki>) como alternativa. La decisión sobre qué plataforma usar fue basada en las ventajas y desventajas que tiene cada una de ellas.
 
-La wiki de GitHub permite integrar directamente la documentación en el resto del proyecto en caso de utilizar un repositorio de GitHub para almacenar el código. MediaWiki, por su parte, es unos de los softwares wiki más populares utilizado, por ejemplo, en Wikipedia (<https://es.wikipedia.org/wiki/Wikipedia:Portada>). Una característica destacable que ofrece MediaWiki es el mantenimiento y soporte a largo plazo (<https://www.mediawiki.org/wiki/Manual:Deciding_which_wiki_software_to_use/es>).
+La wiki de GitHub permite integrar directamente la documentación en el resto del proyecto en caso de utilizar un repositorio de GitHub para almacenar el código. MediaWiki, por su parte, es unos de los softwares wiki más populares utilizado, por ejemplo, en Wikipedia [[6]](<https://es.wikipedia.org/wiki/Wikipedia:Portada>). Una característica destacable que ofrece MediaWiki es el mantenimiento y soporte a largo plazo [[7]](<https://www.mediawiki.org/wiki/Manual:Deciding_which_wiki_software_to_use/es>).
 
-En cuanto a desventajas, ambas opciones son complejas de utilizar, puesto que requieren un nivel algo avanzado de conocimientos para poder utilizar de manera correcta los recursos que ponen a disposición de quienes utilicen las plataformas. En el caso de MediaWiki, además, el mantenimiento también es complejo; a menudo el uso de extensiones es necesario, y la configuración de ellas resulta complicada, especialmente para novatos (<https://www.mediawiki.org/wiki/Manual:Deciding_which_wiki_software_to_use/es>).
+En cuanto a desventajas, ambas opciones son complejas de utilizar, puesto que requieren un nivel algo avanzado de conocimientos para poder utilizar de manera correcta los recursos que ponen a disposición de quienes utilicen las plataformas. En el caso de MediaWiki, además, el mantenimiento también es complejo; a menudo el uso de extensiones es necesario, y la configuración de ellas resulta complicada, especialmente para novatos [[8]](<https://www.mediawiki.org/wiki/Manual:Deciding_which_wiki_software_to_use/es>).
 
 
 ### Herramienta de control de versiones
 
-Como alternativa de herramienta de control de versiones planteamos la posibilidad de utilizar las plataformas GitLab (<https://about.gitlab.com/>) y Bitbucket (<https://bitbucket.org/>). Para tomar la decisión sobre la plataforma a elegir tuvimos que centrarnos en las ventajas y desventajas que ofrecía cada opción (<https://www.clubdetecnologia.net/blog/2017/github-vs-gitlab-vs-bitbucket-que-repositorio-elegir/>).
+Como alternativa de herramienta de control de versiones planteamos la posibilidad de utilizar las plataformas GitLab [[9]](<https://about.gitlab.com/>) y Bitbucket [[10]](<https://bitbucket.org/>). Para tomar la decisión sobre la plataforma a elegir tuvimos que centrarnos en las ventajas y desventajas que ofrecía cada opción [[11]](<https://www.clubdetecnologia.net/blog/2017/github-vs-gitlab-vs-bitbucket-que-repositorio-elegir/>).
 
 Como ventajas, en GitHub destaca la popularidad de la plataforma sobre la competencia, y la integración de ella en los softwares de programación más populares (Eclipse, IntelliJ, ...). En nuestro caso, destaca también la familiarización con GitHub, debido a la cual no necesitaríamos un periodo de adaptación para poder trabajar con esta herramienta. En el caso de GitLab, es destacable el plan gratuito que ofrece; no hay límite en cuanto a la cantidad de repositorios públicos y privados que se permite crear a un usuario. Por último, cabe destacar que la interfaz de usuario que ofrece Bitbucket es bastante atractiva y sencilla de usar.
 
@@ -99,20 +99,20 @@ En este apartado del documento vamos a hablar de las implicaciones legales del p
 ## Software utilizado
 
 Para llevar a cabo este proyecto hemos tenido que utilizar dos lenguajes:
-Java (https://www.java.com/es/) y SQL. Para programar el juego en sí nos hemos apoyado en Java ya que es lo ideal para programar este tipo de juegos básicos. Como software para llevar a cabo nuestro código hemos hecho uso de IntelliJ (https://www.jetbrains.com/es-es/idea/), una aplicación que nos sirve para reflejar nuestro código, comprobar que nuestro código funciona correctamente y ver los errores cometidos.
+Java [[12]](https://www.java.com/es/) y SQL. Para programar el juego en sí nos hemos apoyado en Java ya que es lo ideal para programar este tipo de juegos básicos. Como software para llevar a cabo nuestro código hemos hecho uso de IntelliJ [[13]](https://www.jetbrains.com/es-es/idea/), una aplicación que nos sirve para reflejar nuestro código, comprobar que nuestro código funciona correctamente y ver los errores cometidos.
 
-Además del código hemos añadido una interfaz gráfica basada en JavaFX, y para ello hemos hecho uso de la aplicación Scene Builder (https://gluonhq.com/products/scene-builder/), software que ha hecho posible que el código escrito sea visible en una interfaz gráfica haciendo uso de los distintos componentes que nos ofrece.
+Además del código hemos añadido una interfaz gráfica basada en JavaFX, y para ello hemos hecho uso de la aplicación Scene Builder [[14]](https://gluonhq.com/products/scene-builder/), software que ha hecho posible que el código escrito sea visible en una interfaz gráfica haciendo uso de los distintos componentes que nos ofrece.
 
 El juego lo hemos unido con una base de datos que al final de cada partida muestra al jugador su puntuación, y para eso hemos utilizado el lenguaje SQL.
-Para utilizar este recurso hemos utilizado el software de SQLite (https://www.sqlite.org/index.html) que sirve como una base de datos y la hemos conectado con el código a base de IntelliJ.
+Para utilizar este recurso hemos utilizado el software de SQLite [[15]](https://www.sqlite.org/index.html) que sirve como una base de datos y la hemos conectado con el código a base de IntelliJ.
 
-A lo que se refiere a las imágenes que hemos utilizado para esta interfaz, en nuestro caso los distintos colores de las fichas, las hemos creado mediante los software GIMP (https://www.gimp.org/) y Paint 3D. Todos los softwares anteriormente mencionados son libres de uso, por lo tanto son públicos.
+A lo que se refiere a las imágenes que hemos utilizado para esta interfaz, en nuestro caso los distintos colores de las fichas, las hemos creado mediante los software GIMP [[16]](https://www.gimp.org/) y Paint 3D. Todos los softwares anteriormente mencionados son libres de uso, por lo tanto son públicos.
 
 ## Datos utilizados
 
 Los únicos datos utilizados en el proyecto son los nombres de los participantes (o el nickname que ellos eligan que puede ser cualquiera) que van a jugar la partida. Se requieren dos nombres por partida, los de los usuarios que la jueguen, y estos nombres son posteriormente utilizados para guardarlos en la base de datos y asignarles una puntuación.
 
-En lo que se refiere al RGPD (uso de datos de índole personal) (https://www.boe.es/doue/2016/119/L00001-00088.pdf) no nos ha sido necesario cumplir este reglamento ya que no utilizamos ningun tipo de dato personal. Como nuestro proyecto no incluye ninguna web personal tampoco nos ha sido necesario cumplir el reglamento LSSI, que se utiliza para empresas a nivel estatal que sacan benficios de una web (https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758).
+En lo que se refiere al RGPD (uso de datos de índole personal) [[17]](https://www.boe.es/doue/2016/119/L00001-00088.pdf) no nos ha sido necesario cumplir este reglamento ya que no utilizamos ningun tipo de dato personal. Como nuestro proyecto no incluye ninguna web personal tampoco nos ha sido necesario cumplir el reglamento LSSI, que se utiliza para empresas a nivel estatal que sacan benficios de una web [[18]](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758).
 
 # Planificación temporal
 
@@ -141,7 +141,7 @@ Una vez que termina la partida aparece una última pantalla, en la cual los juga
 
 ## Implementación
 
-Un cambio importante en el programa ha sido la implementación del patrón MVC (<https://es.wikipedia.org/wiki/Modelo%E2%80%93vista%E2%80%93controlador>), para tratar las diferentes partes del programa por separado; cada pantalla del programa tiene su clase asociada, y las interacciones de los usuarios con ellas se redirigen a la clase Konekta4FX, el controlador principal y también la clase principal del programa. Esta es la clase encargada de dar órdenes al resto de objetos del programa. Por último, para manejar la información que la vista del programa necesita mostrar, tenemos varias clases que son utilizadas como modelos, entre las que se incluyen Jokalaria, Taula o Gelaxka.
+Un cambio importante en el programa ha sido la implementación del patrón MVC [[19]](<https://es.wikipedia.org/wiki/Modelo%E2%80%93vista%E2%80%93controlador>), para tratar las diferentes partes del programa por separado; cada pantalla del programa tiene su clase asociada, y las interacciones de los usuarios con ellas se redirigen a la clase Konekta4FX, el controlador principal y también la clase principal del programa. Esta es la clase encargada de dar órdenes al resto de objetos del programa. Por último, para manejar la información que la vista del programa necesita mostrar, tenemos varias clases que son utilizadas como modelos, entre las que se incluyen Jokalaria, Taula o Gelaxka.
 
 En esta versión de la aplicación también ha sido implementado un ranking al final de la partida, en el cual se muestra información de anteriores partidas y usuarios. Para ello, ha sido necesario desarrollar una base de datos, con su correspondiente controlador, el cual resulta útil a la hora de relacionar el programa con la base de datos.
 
